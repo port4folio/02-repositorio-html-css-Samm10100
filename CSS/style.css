@@ -1,3 +1,16 @@
+body{
+    margin: 1px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+main{
+    padding: 0px 100px;
+}
+
 header{ 
     background-color: black;
     padding: 5px;
@@ -6,10 +19,11 @@ nav ul{
     display: flex;
     list-style: none;
     gap: 5px;
+    margin: 1px;/**/
 }
 nav li{
     color: white;
-    padding: 5px;
+    padding: 15px;
 }
 nav a{
     text-decoration: none;
@@ -20,4 +34,20 @@ li:hover{
 }
 #p1{
     color: gray;
+}
+.p1{
+    text-align: justify;
+    padding: 20px;
+    word-spacing: 10px;
+    letter-spacing: 5px;
+    font-size: 15px;
+    box-shadow: 0px 0px 15px;
+    background-image: url("../images/fondo.png"), url("../images/fondo.png"),url("../images/fondo.png"), url("../images/fondo.png"), url("../images/fondo.png"), url("../images/fondo.png"),url("../images/fondo.png"); 
+    background-repeat: no-repeat;
+    background-size: 100px, 100px, 100px, 100px, 100px, 200px;
+    background-position: top left, top right, top center, bottom left, bottom right, center, center;  
+}
+#bv{
+    font-size: 35px;
+    text-shadow: 10px 10px 5px burlywood;
 }
