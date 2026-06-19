@@ -15,14 +15,14 @@
     <style>
         p {
             font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-            border: 2px green;
+            border: 5px green;
             padding: 10px;
             border-radius: 5px;
         }
 
         table,
         th {
-            border: 5px green;
+            border: 10px green;
         }
     </style>
     <link rel="stylesheet" href="css/style.css">
@@ -42,7 +42,9 @@
                 <li><a href="#bv">Inicio</a></li>
                 <li><a href="#HT">Historia</a></li>
                 <li><a href="#pd">Rutas</a></li>
-                <li><a href="#pd">Contacto</a></li>
+                <li><a href="#CTO">Contacto</a></li>
+                <li><a href="#G">Guía</a></li>
+
             </ul>
         </nav>
     </header>
@@ -136,7 +138,7 @@
                         <td>Torres del Paine</td>
                         <td>$350.000</td>
                         <td>Primavera</td>
-                        <td><a href="#" class="btn btn-info"><i class="bi bi-plus-circle-fill"></i> &nbsp; Ver
+                        <td><a href="#HT" class="btn btn-info"><i class="bi bi-plus-circle-fill"></i> &nbsp; Ver
                                 detalles</a>
                     </tr>
                     <tr>
@@ -170,18 +172,21 @@
                         <td>3</td>
                         <td>Estrecho de Magallanes</td>
                         <td>$150.000</td>
+                        <td>Invierno</td>
                         <td><a href="#bv">Ver Imagenes</a></td>
                     </tr>
                     <tr>
                         <td>4</td>
                         <td>Mirador Pumas</td>
                         <td>$139.990</td>
+                        <td>Primavera</td>
                         <td><a href="#bv">Ver Imagenes</a></td>
                     </tr>
                     <tr>
                         <td>5</td>
                         <td>Sector Huemul</td>
                         <td>$120.000</td>
+                        <td>Otoño</td>
                         <td><a href="#bv">Ver Imagenes</a></td>
                     </tr>
                 </tbody>
@@ -191,8 +196,9 @@
         <h2 id="pd">"Pasos para reservar tu aventura".</h2>
 
         <p 
+
         <dl>
-            <dt>Guía</dt>
+            <dt id="G">Guía</dt>
             <dd>
                 Pasos para organizar y reservar:
             Elige destino y presupuesto: Fija cuánto dinero puedes gastar y cuánto tiempo
@@ -205,11 +211,12 @@
             desplazamientos entre ciudades.
             Verifica documentación: Revisa la vigencia de tu pasaporte o cédula de
             identidad y asegúrate de cumplir con los requisitos del país de destino.</dd>
+
         </dl>
         </p>
 
          <dt>Contacto</dt>
-        <li>    
+        <li id="CTO">    
             Nombre: Juan Carlos Ibañes(Guia explorador)
             Correo: Viajes@gmail.cl
             Número: +56 9 43546732
